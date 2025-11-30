@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Food Detector — Multi Model ONNX</title>
+<style>
+  body { background:#111; color:white; text-align:center; font-family:Arial }
+  canvas { width:95%; max-width:860px; border:2px solid #444; margin-top:18px }
+  #info { margin-top:20px; font-size:21px }
+</style>
+</head>
+<body>
+
+<h2>Food & Fruit Detection — ONNX</h2>
+
+<video id="video" autoplay playsinline muted style="display:none"></video>
+<canvas id="canvas" width="640" height="480"></canvas>
+<div id="info">🔍 Arahkan kamera ke makanan atau buah...</div>
+
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.19.2/dist/ort.min.js"></script>
+<script type="module" src="./main.js"></script>
+
+</body>
+</html>
